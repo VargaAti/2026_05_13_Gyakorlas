@@ -49,5 +49,7 @@ spanyol_pi = []
 for pilota in pilotak:
     if pilota.nemzet == "spanyol":
         spanyol_pi.append(pilota.osszpont)
-
+        
+if spanyol_pi == []:
+    print("Nincs spanyol pilóta.")
 print(f"3.5 feladat: A spanyol pilótál átlagos pontszáma {statistics.mean(spanyol_pi)} pont.")
